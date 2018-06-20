@@ -13,3 +13,11 @@ The instructions consist of two sections:
 - In the Location field choose whatever you want (recommended: West EU)
 - In the resource group field create a new one and give it a name of your liking
 - Don't touch other options and press Create
+
+## Deploying the web app into Azure
+
+- Login into your Microsoft account in azure portal:
+
+      https://portal.azure.com
+- Press on the button "Create a resource"
+- In the search line search for "Web App" and when you find the resource press on "create"
