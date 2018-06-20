@@ -1,8 +1,8 @@
 ### Project requirements
 
 First install the next tools:
-•	Notice: whenever I use quota signs (“example”), do not write them as well, it’s just to clarify where the command or name begins and ends.
-•	python 3.6:
+-	Notice: whenever I use quota signs (“example”), do not write them as well, it’s just to clarify where the command or name begins and ends.
+-	python 3.6:
 o	https://www.python.org/
 o	During the installation process, please choose to add python.exe to PATH, if you didn’t do it, please do it according to the following tutorial:
 o	https://superuser.com/questions/143119/how-do-i-add-python-to-the-windows-path
