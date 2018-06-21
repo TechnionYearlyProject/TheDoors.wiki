@@ -14,9 +14,23 @@ Then follow the installation instructions given in the "Installation Instruction
 
 ## Backend Development
 
-All of our backend code is in the "models" directory.
+The simulation engine code and some basic API for working with the database are in the "common" directory.
+
+The rest of our backend code is in the "models" directory and you should write your backend code there as well.
+These are our current files (and what they contain):
+1. Analytics - the analytics code (room occupancy, statistics, etc)
+2. Order - the code for putting a room order in the system.
+3. Schedule - the code that represents a weekly schedule of a user.
+4. User - the code that represents a user in the system.
+5. facilities - the code that represents facilities table in the DB
+6. friends - the code for addition and removal of friends.
+
 
 ## Frontend Development
+
+1. Images and other static assets need to be added to the "static" directory.
+2. HTML pages should be written under "templates" directory.
+3. All your Flask/RESTful code should be written in main.py
 
 
 ##  Tests
