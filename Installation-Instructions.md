@@ -31,17 +31,14 @@ In a different command line do the next instructions:
 -	Clone our project from github with the following command: 
 
         git clone https://github.com/TechnionYearlyProject/TheDoors.git
--	From: *path to the Github project*\TheDoors\project\venv\Scripts run the command: activate.bat
-
--	Notice: please run the following commands after successfully running the script “activate.bat” (you will know the script ran successfully by seeing “(venv)” at the beginning of the line in your CMD instance).
-
 -	Run the command “pip install mongoengine”
 -	Run the command “pip install flask_mongoengine”
 -	Run the command “pip install flask_login”
 -	Run the command “pip install flask_migrate”
--	From: *path to the Github project*\TheDoors\project run the command: set FLASK_APP=theDoors.py
--	From: *path to the Github project*\TheDoors\project\app run the command: flask run
--	Go to URL: http://localhost:5000/login
+-	Run the command “pip install numpy”
+-	From: *path to the Github project*\TheDoors\ run the command: set FLASK_APP=main.py
+-	From: *path to the Github project*\TheDoors\ run the command: flask run
+-	Go to URL: http://localhost:5000/
 -	Admin account details: Username: Tom Password: 123
 -	Regular user (employee) account details: Username: user Password: 123
 -	Please notice that Tom is with capital T but user isn’t with capital u, that’s how you should type it.
