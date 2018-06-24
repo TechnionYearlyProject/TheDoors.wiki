@@ -39,6 +39,3 @@ In a different command line do the next instructions:
 -	From: *path to the Github project*\TheDoors\ run the command: set FLASK_APP=main.py
 -	From: *path to the Github project*\TheDoors\ run the command: flask run
 -	Go to URL: http://localhost:5000/
--	Admin account details: Username: Tom Password: 123
--	Regular user (employee) account details: Username: user Password: 123
--	Please notice that Tom is with capital T but user isn’t with capital u, that’s how you should type it.
