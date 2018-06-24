@@ -30,7 +30,7 @@ First install the next tools:
 In a different command line do the next instructions:
 -	Clone our project from github with the following command: 
 
-        git clone https://github.com/yrnoz/TheDoors.git
+        git clone https://github.com/TechnionYearlyProject/TheDoors.git
 -	Run the command “pip install mongoengine”
 -	Run the command “pip install flask_mongoengine”
 -	Run the command “pip install flask_login”
