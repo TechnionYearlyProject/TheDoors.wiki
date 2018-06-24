@@ -1,6 +1,16 @@
 In this page we shall describe how you're going to deploy the website into the web.
 The instructions consist of two sections:
 
+## Changes required in your project files
+- Go to "database.py" and comment the following line (in initialize() function): 
+
+`        client = pymongo.MongoClient(Database.URI)`
+- Go to "database.py" and uncomment the following lines (in initialize() function): 
+
+`        # client = pymongo.MongoClient(os.getenv("CUSTOMCONNSTR_MONGOURL"))`
+
+`        # Database.DATABASE.authenticate(name=os.getenv("CUSTOMCONNSTR_MONGO_USERNAME"),password=os.getenv("CUSTOMCONNSTR_MONGO_PASSWORD"))`
+
 ## Creating a CosmosDB database
 - Login into your Microsoft account in azure portal:
 
